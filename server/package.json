@@ -67,7 +67,7 @@
     "archiver": "^8.0.0",
     "async-lock": "^1.4.0",
     "bcrypt": "^6.0.0",
-    "body-parser": "^2.2.0",
+    "body-parser": "^2.4.0",
     "bullmq": "^6.0.0",
     "chokidar": "^5.0.0",
     "compression": "^1.8.0",
@@ -91,7 +91,7 @@
     "lodash-es": "^4.17.21",
     "luxon": "^3.4.2",
     "mnemonist": "^0.40.3",
-    "multer": "^2.0.2",
+    "multer": "^2.5.0",
     "nest-commander": "^3.16.0",
     "nestjs-cls": "^7.0.0",
     "nestjs-kysely": "3.1.4",
@@ -118,7 +118,7 @@
     "ua-parser-js": "^2.0.0",
     "uuid": "^14.0.0",
     "validator": "^13.12.0",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
